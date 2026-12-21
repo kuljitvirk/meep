@@ -1,0 +1,43 @@
+sudo apt-get install build-essential
+build-essential is already the newest version (12.9ubuntu3).
+The following packages were automatically installed and are no longer required:
+  libwmf0.2-7 libwpe-1.0-1 libwpebackend-fdo-1.0-1 nvidia-firmware-535-535.113.01 nvidia-firmware-535-535.146.02
+Use 'sudo apt autoremove' to remove them.
+0 upgraded, 0 newly installed, 0 to remove and 122 not upgraded.
+
+sudo apt-get install gfortran
+Installed: gfortran gfortran-11 libgfortran-11-dev
+
+Installed: liblapack-dev, libblas-dev
+
+
+libgmp-dev is already the newest version (2:6.2.1+dfsg-3ubuntu1).
+
+swig swit4.0
+
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+E: Unable to locate package guile-2.0-dev
+E: Couldn't find any package by glob 'guile-2.0-dev'
+E: Couldn't find any package by regex 'guile-2.0-dev'
+
+Installed guile-3.0-dev
+
+
+Libraries have been installed in:
+   /home/kvirk/meep_install/lib/python3.10/site-packages/meep/mpb
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
